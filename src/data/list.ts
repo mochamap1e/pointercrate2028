@@ -740,7 +740,7 @@ export const list: ListLevel[] = [
         publisher: "IIINePtunEIII",
         videoId: "",
         verifier: users[1],
-        victors: [users[3]],
+        victors: [users[3], users[0]],
         tier: 2,
         levelId: 341613,
         difficulty: "easy"
